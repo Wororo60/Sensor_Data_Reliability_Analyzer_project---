@@ -1,0 +1,4 @@
+2026-12-01 10:00 sensor gateway started
+2026-12-01 10:01 temperature packet received
+2026-12-01 10:02 humidity packet received
+2026-12-01 10:03 missing sensor value detected
